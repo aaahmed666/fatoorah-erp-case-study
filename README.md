@@ -19,6 +19,7 @@ A cloud accounting, invoicing and business management system for companies in Sa
 - Delivered warehouse, stock transfer, price list and point-of-sale features.
 - Built a reusable data-table system with saved column order and visibility, shared across dozens of modules.
 - Implemented role permissions that control both what users see and what they can do.
+- Built the registration flow of the Next.js company website, and login and cart screens for the redesigned point of sale.
 
 ## Contact
 
